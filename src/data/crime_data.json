@@ -1,0 +1,77 @@
+{
+  "districts": [
+    {
+      "id": "sundargarh",
+      "name": "Sundargarh/Rourkela District",
+      "baseScore": 82,
+      "volatility": 4,
+      "primaryRisk": "Industrial/Property Disputes",
+      "populationDensity": 216,
+      "lastReportedYear": 2023,
+      "coordinates": {
+        "lat": { "min": 21.5, "max": 22.8 },
+        "lon": { "min": 84.0, "max": 85.5 }
+      }
+    },
+    {
+      "id": "delhi",
+      "name": "New Delhi Sector 15",
+      "baseScore": 48,
+      "volatility": 12,
+      "primaryRisk": "Snatching & Vehicle Theft",
+      "populationDensity": 11297,
+      "lastReportedYear": 2023,
+      "coordinates": {
+        "lat": { "min": 28.0, "max": 29.0 },
+        "lon": { "min": 76.5, "max": 77.5 }
+      }
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai Corporate Zone",
+      "baseScore": 76,
+      "volatility": 6,
+      "primaryRisk": "Financial & Cyber Fraud",
+      "populationDensity": 20694,
+      "lastReportedYear": 2023,
+       "coordinates": {
+        "lat": { "min": 18.8, "max": 19.3 },
+        "lon": { "min": 72.7, "max": 73.0 }
+      }
+    },
+    {
+      "id": "bangalore",
+      "name": "Bengaluru Urban",
+      "baseScore": 79,
+      "volatility": 8,
+      "primaryRisk": "Traffic/Road Safety",
+      "populationDensity": 4381,
+      "lastReportedYear": 2023,
+      "coordinates": {
+        "lat": { "min": 12.8, "max": 13.1 },
+        "lon": { "min": 77.4, "max": 77.8 }
+      }
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata Metropolitan",
+      "baseScore": 85,
+      "volatility": 5,
+      "primaryRisk": "Public Nuisance",
+      "populationDensity": 24252,
+      "lastReportedYear": 2023,
+      "coordinates": {
+        "lat": { "min": 22.4, "max": 22.7 },
+        "lon": { "min": 88.2, "max": 88.5 }
+      }
+    }
+  ],
+  "nationalAverage": {
+    "name": "Regional India (General)",
+    "baseScore": 74,
+    "volatility": 3,
+    "primaryRisk": "Unreported Petty Crimes",
+    "populationDensity": 464,
+    "lastReportedYear": 2023
+  }
+}

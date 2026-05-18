@@ -1,0 +1,12 @@
+{
+  "name": "Suraksha",
+  "description": "A high-fidelity legal safety and empowerment platform for India, providing AI-powered legal guidance, secure evidence storage, and emergency assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
